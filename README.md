@@ -334,7 +334,7 @@ Key highlights of this experience:
 
 This experience strengthened my understanding of **how AI and algorithms are applied in real products**, bridging theoretical knowledge with practical, production-ready implementations.
 
-The codes for APIs are confedential and cannot be post on my github account.
+The API code belongs to the company and is not part of this repository.
 
 
 </div>
